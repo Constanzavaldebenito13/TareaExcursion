@@ -18,8 +18,8 @@ public class ExcursionMapper {
         Excursion excursion;
         int tipo=rs.getInt("id_tipo");
         if(tipo==1){
-            double desnivelMetros=rs.getDouble("desnivel_Metros");
-            boolean guiaBilingue=rs.getBoolean("guia_Bilingue");
+            double desnivelMetros=rs.getDouble("desnivel_metros");
+            boolean guiaBilingue=rs.getBoolean("guia_bilingue");
             boolean seguroIncluido=rs.getBoolean("seguro_incluido");
 
             excursion=new Trekking(codigo,participantes,distanciaKm,desnivelMetros,guiaBilingue,seguroIncluido);
